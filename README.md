@@ -56,9 +56,6 @@ EM ANDAMENTO ──────────────────────�
 
 NO AR ──────────────────────────────────────────────────
 
-<a href="https://arquivos-de-ux.vercel.app">Arquivos de UX</a>  Glossário de Product Design · 164 termos
-                Next.js · Supabase · Vercel
-
 <a href="https://github.com/alexsamn/reprograma-ia-aplicada">Reprograma</a> .... 13 entregas do curso IA Aplicada
                 (9 individuais · 4 em grupo)
 
