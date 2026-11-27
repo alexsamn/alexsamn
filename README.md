@@ -6,16 +6,19 @@ Idiomas ....... Português (nativo) · Inglês (C1)
 
 PROJETO FINAL ──────────────────────────────────────────
 
-<a href="https://elasmapeiam.vercel.app">ElasMapeiam</a> ... Mapa colaborativo de bicicletários em SP
+ElasMapeiam ... Mapa colaborativo de bicicletários em SP
                 mostra se o lugar ainda funciona e quando
                 isso foi confirmado pela última vez
-Pesquisa ...... 144 respostas de ciclistas de SP
-                47% já deixaram de ir a algum lugar por
-                não saber onde deixar a bike
+Pesquisa ...... 172 respostas de ciclistas de SP
+                48% citaram não saber onde deixar a
+                bike como motivo para deixar de ir
+                a algum lugar
 IA ............ Gemini extrai critérios e tira dados
                 pessoais do relato · moderação humana
+Validação ..... 20 relatos reais · 3 avaliadoras
+                2 rodadas de prompt (v1 → v2)
 Stack ......... TanStack Start · Supabase · Leaflet · Vercel
-Código ........ <a href="https://github.com/alexsamn/elasmapeiam">github.com/alexsamn/elasmapeiam</a>
+Código ........ github.com/alexsamn/elasmapeiam
 
 
 HACKATHONS ─────────────────────────────────────────────
@@ -40,15 +43,15 @@ FORMAÇÃO ───────────────────────
 
 Design de Moda ........ Senac
 Análise e Desenv. ..... FIAP
-IA Aplicada ........... Todas em Tech · Reprograma (2026)
+IA Aplicada ........... Todas em Tech · Reprograma · 240 h (2026)
 Em curso .............. Product Design · Design Circuit
 
 
 EM ANDAMENTO ───────────────────────────────────────────
 
 01 ............ ElasMapeiam
-                validação da IA com 3 avaliadoras e
-                teste com ciclistas
+                lançamento no grupo Vespas · meta de
+                30 ciclistas em 30 bicicletários
 
 02 ............ Repô
                 do protótipo vencedor ao app real
@@ -56,8 +59,8 @@ EM ANDAMENTO ──────────────────────�
 
 NO AR ──────────────────────────────────────────────────
 
-<a href="https://github.com/alexsamn/reprograma-ia-aplicada">Reprograma</a> .... 13 entregas do curso IA Aplicada
-                (9 individuais · 4 em grupo)
+Reprograma .... 16 entregas do curso IA Aplicada
+                (12 individuais · 4 em grupo)
 
 
 FERRAMENTAS ────────────────────────────────────────────
@@ -81,5 +84,5 @@ Mora comigo ... Mika
 
 CONTATO ────────────────────────────────────────────────
 
-Portfólio ..... <a href="https://alexsandramoura.com.br">alexsandramoura.com.br</a>
-LinkedIn ...... <a href="https://www.linkedin.com/in/alexsandramoura">in/alexsandramoura</a>
+Portfólio ..... alexsandramoura.com.br
+LinkedIn ...... in/alexsandramoura
